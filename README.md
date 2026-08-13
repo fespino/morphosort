@@ -24,9 +24,7 @@ findings survive, under which failure conditions? Either outcome is a
 result.
 
 **Status: pre-implementation.** The experiment design, hypotheses, and
-conditions matrix were written and frozen before this repo was created;
-the write-up series starts with the pre-registration story (link coming
-with the first post).
+conditions matrix were written and frozen before this repo was created.
 
 Related work, credited up front: this is not the first actor-model
 implementation of the paper —
